@@ -1135,11 +1135,11 @@
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="expressiveos" revision="bb6409ba9768b157027021a34baec5021f7e65f5" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/expressiveos" name="vendor_expressiveos" remote="expressiveos" revision="334c4dab9974e69ec2dfc6a3c59cb3da1e577135" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/extras" name="vendor_extras" remote="expressiveos" revision="c95b1004e2e4e3606228eb80b4b8d9d7bfc52a62" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="vendor/gms" name="vendor_gms" remote="expressiveos" revision="374c9aa9c8a43fc92c56544c76d6935a4a7bdf33" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" clone-depth="1" />
+  <project path="vendor/gms" name="vendor_gms" remote="expressiveos" revision="455105cae77c2077f1139072e12badae5bdff0a0" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" clone-depth="1" />
   <project path="vendor/gms-mosey" name="vendor_gms-mosey" remote="expressiveos" revision="931dc880a8f4c76b6a55a37cf53b7fd449094e24" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/google/cheetah" name="vendor_google_cheetah" remote="expressiveos-devices" revision="a42695f867239da91c3e2bb220655a9f2c7c7316" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/google/husky" name="vendor_google_husky" remote="expressiveos-devices" revision="f586d7f11e4dd5c2e19357389b514efa71a57a8d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="vendor/pixel-style" name="vendor_pixel-style" remote="expressiveos" revision="cbb9ea9a5c741ccc63b1c7e467521935ea16c85d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="vendor/pixel-style" name="vendor_pixel-style" remote="expressiveos" revision="f09d0b6a315ba5fe49c29c36b3d256f33551b64c" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/themes" name="vendor_themes" remote="expressiveos" revision="66b2f6eee39227e5f521af973dc3239ca565ff07" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/unbundled_google/packages/SettingsGoogle" name="vendor_packages_SettingsGoogle" remote="expressiveos" revision="5f2190d14f49ac823e094b34bd0df863eb537aae" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="vendor_packages_SystemUIGoogle" remote="expressiveos" revision="81713c096c2550475d054ef0e092f23a8801dd12" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
