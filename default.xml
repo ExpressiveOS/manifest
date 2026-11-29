@@ -1130,7 +1130,7 @@
   <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" remote="expressiveos" revision="94d0529dd694104a680c1daacf228974963e7872" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="expressiveos" revision="b5563e89a076d8c2f1edec1d2b732bee22cae90a" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/ThemeStore" name="packages_apps_ThemeStore" remote="expressiveos" revision="3cab823265410afe56d21d882ebeeebe6f05ed83" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="packages/apps/Updater" name="packages_apps_Updater" remote="expressiveos" revision="76bdcf127489b1830325d1847d3b2cf626be5a30" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="packages/apps/Updater" name="packages_apps_Updater" remote="expressiveos" revision="a77df653e4ef2f280cfb6ccc6b9d1398739618f0" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="expressiveos" revision="c4d33d518af684d42e99ef2b3640c092a2639657" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="expressiveos" revision="bb6409ba9768b157027021a34baec5021f7e65f5" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/expressiveos" name="vendor_expressiveos" remote="expressiveos" revision="334c4dab9974e69ec2dfc6a3c59cb3da1e577135" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
