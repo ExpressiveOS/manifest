@@ -1076,14 +1076,14 @@
   <project path="trusty/vendor/google/aosp" name="trusty/vendor/google/aosp" remote="aosp" revision="9c665900ef073ff232ad891bd440fa8f129018fe" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="trusty,pdk">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project path="device/google/cubs" name="device_google_cubs" remote="expressiveos-devices" revision="3a06cb3a3dabc8f2987aa404ad7fc196565e7a58" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="device/google/grizzly" name="device_google_grizzly" remote="expressiveos-devices" revision="625ef0ac7ff03435dfb8ea0366fcc14b15e8e065" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="device/google/cubs" name="device_google_cubs" remote="expressiveos-devices" revision="65d977646ab9d4af785fce1341a3ef7bef6cca14" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="device/google/grizzly" name="device_google_grizzly" remote="expressiveos-devices" revision="af9eecb62fd04d2bc9368252bf133294cae9771c" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/gs201" name="device_google_gs201" remote="expressiveos-devices" revision="21af5b7a7b0f5e0e5d3d41ce920bb005a08a2df5" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/husky" name="device_google_husky" remote="expressiveos-devices" revision="828b7b515f51e1a1129ca1b853b8417155076eba" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="device/google/kodiak" name="device_google_kodiak" remote="expressiveos-devices" revision="5481756c165bf6968ba3e27552c80eb7cc0dcaca" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="device/google/kodiak" name="device_google_kodiak" remote="expressiveos-devices" revision="84647c899f658f8b72f76629000c46230b6e0e12" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/pantah" name="device_google_pantah" remote="expressiveos-devices" revision="29c2dbb6de2df898c96e322936b974ac1c970aa4" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/shusky" name="device_google_shusky" remote="expressiveos-devices" revision="16fba0bf59873191bcd6c95e4474371f131d245a" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="device/google/yogi" name="device_google_yogi" remote="expressiveos-devices" revision="2e0a016e5781e5cd052a1a614ef55ace190f9532" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="device/google/yogi" name="device_google_yogi" remote="expressiveos-devices" revision="6ce5051dbd27bf8e1ef179801967a97e75535dfd" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/zuma" name="device_google_zuma" remote="expressiveos-devices" revision="c1985d0f9bf3c494777da59631bb61ef99226ab3" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="expressiveos" revision="0165827a1c0c7076faa236fb01dcd5f877595ecf" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="external/json-c" name="external_json-c" remote="expressiveos" revision="53b84fa96d174d7debafa3ac560dc36271872637" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
