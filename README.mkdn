@@ -1,12 +1,12 @@
 # ExpressiveOS 2.0 (Pure AOSP)
 
-The manifest of ExpressiveOS 2.0, based directly on Google AOSP `android-17.0.0_r1` (`CP2A`) with monthly Android Security Bulletin (ASB) patches managed via `sources/update-aosp.py`. Every `<project>` in `default.xml` is pinned to an immutable 40-hex commit SHA:
+The manifest of ExpressiveOS 2.0, based directly on Google AOSP `android-17.0.0_r2` (`CP4A`, December 2026) with monthly Android Security Bulletin (ASB) patches managed via `sources/update-aosp.py`. Every `<project>` in `default.xml` is pinned to an immutable 40-hex commit SHA:
 
-- **AOSP projects** (`remote="aosp"`, `https://android.googlesource.com`) are pinned to their exact `android-17.0.0_r1` commit SHAs.
+- **AOSP projects** (`remote="aosp"`, `https://android.googlesource.com`) are pinned to their exact `android-17.0.0_r2` commit SHAs.
 - **ExpressiveOS core projects** (`remote="expressiveos"`, `https://github.com/ExpressiveOS`) track branch `expressiveos-2.0`: ExpressiveOS-customized frameworks, system daemons, apps, vendor/GMS, and HALs.
 - **ExpressiveOS ASB forks** (`remote="expressiveos-asb"`, `https://github.com/ExpressiveOS-ASB`) carry pure upstream AOSP monthly Android Security Bulletin (ASB) cherry-picks.
 - **ExpressiveOS device projects** (`remote="expressiveos-devices"`, `https://github.com/ExpressiveOS-Devices`) hold the 6 Pixel device trees (`cheetah`, `husky`, `kodiak`, `grizzly`, `cubs`, `yogi`), Pixel HALs/sepolicy, and Git LFS vendor repos (`vendor_google_cheetah`, `vendor_google_husky`).
-- **Prebuilt vendor & factory kernel images**: `vendor_gms`, `vendor_google_cheetah`, and `vendor_google_husky` sync Git LFS objects via `ExpressiveOS/blobs`; Pixel 11 vendor blobs and `vendor/google/<device>-kernel-images` are staged on the build server by the kit.
+- **Prebuilt vendor & factory kernel images**: `vendor_gms`, `vendor_google_cheetah`, and `vendor_google_husky` sync Git LFS objects via `ExpressiveOS/blobs`; Pixel 11 vendor blobs (`vendor/google/<device>`, plus optional `vendor/google/<device>-gms` for GMS builds) and `vendor/google/<device>-images` are extracted from stock Pixel 11 factory images.
 
 ## Initialize local repository
 ```bash
@@ -18,7 +18,34 @@ repo init -u https://github.com/ExpressiveOS/manifest -b expressiveos-2.0 --git-
 repo sync -c -j4 --no-clone-bundle --no-tags
 ```
 
-## Build & Monthly ASB Updates
-ExpressiveOS 2.0 is built and updated with `expressiveos-cheetah` (`eos-2.0` in [Denson9874-Device-Central](https://github.com/denson9874/Denson9874-Device-Central)):
-- `setup.sh` / `prepare.sh` / `tools/eos-images.sh` configure and build `eos_<device>-cp2a-user` (`cheetah`, `husky`, `kodiak`, `grizzly`, `cubs`, `yogi`) using Wild Kernel GKI + stock Google factory modules.
+## Build Flavors (GApps / microG / Vanilla)
+ExpressiveOS 2.0 defaults to Official GApps (`WITH_GMS=true`, `ro.expressiveos.version=2.0`) and also supports Vanilla and microG builds:
+
+- **GApps (default)**:
+  ```bash
+  source build/envsetup.sh
+  lunch eos_<device>-cp4a-user
+  m
+  ```
+- **microG (`ro.expressiveos.version=2.0-microG`)**:
+  Place your microG tree at `vendor/microg` (with `vendor/microg/microg.mk`) or `vendor/partner_gms` (with `vendor/partner_gms/products/gms.mk`) via a local manifest, then build with:
+  ```bash
+  source build/envsetup.sh
+  WITH_MICROG=true lunch eos_<device>-cp4a-user
+  WITH_MICROG=true m
+  ```
+  `WITH_MICROG=true` automatically forces `WITH_GMS=false`, swaps to AOSP `SystemUI` and `Settings` (keeping Expressive Studio, ThemeEngine, and M3 Expressive), omits GMS/Google AI/Assistant/Now Playing/Hotword/SCONE/Tycho packages, installs standalone `privapp-permissions-<device>-vanilla-{product,system_ext}.xml` allowlists for kept Pixel hardware/carrier/camera/eSIM/satellite/display priv-apps under `ro.control_privapp_permissions=enforce`, and enables built-in microG signature spoofing (`MicrogUtils.java`).
+- **Vanilla (`ro.expressiveos.version=2.0-Vanilla`)**:
+  ```bash
+  source build/envsetup.sh
+  WITH_GMS=false lunch eos_<device>-cp4a-user
+  WITH_GMS=false m
+  ```
+- **Pixel 11 vendor blob extraction (`kodiak`, `grizzly`, `cubs`, `yogi`)**:
+  - `device/google/<device>/proprietary-files.txt` contains the core hardware, telephony, camera, eSIM, satellite, and display blobs (`vendor/google/<device>`), suitable for both microG/Vanilla and GApps builds.
+  - `device/google/<device>/proprietary-files-gms.txt` contains the GMS-only Google AI, Assistant, Hotword, and Now Playing blobs (`vendor/google/<device>-gms`, inherited only when `WITH_GMS=true`).
+
+## Official Build Kit & Monthly ASB Updates
+Official ExpressiveOS 2.0 builds and monthly ASB updates are managed with `expressiveos-cheetah` (`eos-2.0` in [Denson9874-Device-Central](https://github.com/denson9874/Denson9874-Device-Central)):
+- `setup.sh` / `prepare.sh` / `tools/eos-images.sh` configure and build `eos_<device>-cp4a-user` (`cheetah`, `husky`, `kodiak`, `grizzly`, `cubs`, `yogi`).
 - `sources/update-aosp.py` (`check`, `plan`, `create-repos`, `push`, `verify`, `lint`) applies monthly `android-security-17.0.0_r*` security bulletins cleanly without touching branch `expressiveos` (1.x).
