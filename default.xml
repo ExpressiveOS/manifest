@@ -5,7 +5,7 @@
   <remote name="expressiveos-asb" fetch="https://github.com/ExpressiveOS-ASB" revision="expressiveos-2.0" />
   <remote name="expressiveos-devices" fetch="https://github.com/ExpressiveOS-Devices" revision="expressiveos-2.0" />
   <default revision="refs/tags/android-17.0.0_r2" remote="aosp" sync-j="4" />
-  <project path="build/make" name="build" remote="expressiveos" revision="ea85b139a93a9ef3799186d0d74d0fe434ce65a5" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" groups="pdk,sysui-studio">
+  <project path="build/make" name="build" remote="expressiveos" revision="090cdf3c9ac86b67c6c3f881f5e1afdeef8a904f" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
