@@ -587,7 +587,7 @@
   <project path="external/zucchini" name="platform/external/zucchini" remote="aosp" revision="e256025d9d9c906caba814fd7b99a311ac8b8ec1" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk" />
   <project path="external/zxing" name="platform/external/zxing" remote="aosp" revision="e4ac4add3dec52f742b27d457155755100c3053b" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk" />
   <project path="frameworks/av" name="frameworks_av" remote="expressiveos" revision="74152b827dc0f4c2a7225faca2795cf5b04b94e0" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" groups="pdk,sysui-studio" />
-  <project path="frameworks/base" name="frameworks_base" remote="expressiveos" revision="cb98c1f13ce376627149f67a7f5a499b8ad45d03" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/base" name="frameworks_base" remote="expressiveos" revision="6479933fd6008fca023de213109d4fbd7fbe40db" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" remote="aosp" revision="20cbe7934d5e2890a391606a7e49285f7ba40090" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk" />
   <project path="frameworks/compile/mclinker" name="platform/frameworks/compile/mclinker" remote="aosp" revision="22f2506e585270da53cb910f6fda92395f6550c1" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk" />
   <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" remote="aosp" revision="4080160ebeff7fef5d5ce7062b571830c8cc937e" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk" />
@@ -1095,7 +1095,7 @@
   <project path="packages/apps/BtHelper" name="packages_apps_BtHelper" remote="expressiveos" revision="1eaae6adf1c74cfeaebfdec2c089b7caedee7053" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="expressiveos" revision="0725fe6f163df2c9ed2635d29d76df49dc0d8318" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/EvoEgg" name="packages_apps_EvoEgg" remote="expressiveos" revision="b8e2a6fd72e1686d533468441ff036bfd980512d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="expressiveos" revision="e78278615e6e2198d5838dec1ac0e019d81404c1" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="expressiveos" revision="739cdd818123489156003a51c442d464f9a0b8b0" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="expressiveos" revision="7124abb6afb6acb580ba71d5f6569127c86d111a" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="expressiveos" revision="7fccc9a69e3e7699e93ef09abdde61995ef9013c" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="expressiveos" revision="f5de066214f791269d6fbd07de5b5801284142a4" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
@@ -1106,7 +1106,7 @@
   <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="expressiveos" revision="ed848f5631faff3a5526747c10ceb3a0fe95ce0d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="expressiveos" revision="9d55267caf6d59c1a7eb6744f75b6703ab06866f" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/expressiveos" name="vendor_expressiveos" remote="expressiveos" revision="0470002877c9362ad16afbc4c70e1b6b97daac1b" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="vendor/extras" name="vendor_extras" remote="expressiveos" revision="f09dd7dc4fa7908478216c2d21908cc2ea34cc48" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="vendor/extras" name="vendor_extras" remote="expressiveos" revision="76c27faebfee19943b2c6799e08a0741f5b17b22" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/gms" name="vendor_gms" remote="expressiveos" revision="7d126a42b41db2d644dc09ce2eff42abc054a032" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" clone-depth="1" />
   <project path="vendor/gms-mosey" name="vendor_gms-mosey" remote="expressiveos" revision="931dc880a8f4c76b6a55a37cf53b7fd449094e24" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/google/cheetah" name="vendor_google_cheetah" remote="expressiveos-devices" revision="0cd812ba50bf07ffd3cd917d0ceebd8f97e6d337" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
