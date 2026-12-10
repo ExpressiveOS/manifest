@@ -1111,7 +1111,7 @@
   <project path="packages/apps/Updater" name="packages_apps_Updater" remote="expressiveos" revision="cb4c9958e4552f0a54c1c3ae63bf9377014c3fc8" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="expressiveos" revision="ed848f5631faff3a5526747c10ceb3a0fe95ce0d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="expressiveos" revision="9d55267caf6d59c1a7eb6744f75b6703ab06866f" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="vendor/expressiveos" name="vendor_expressiveos" remote="expressiveos" revision="0470002877c9362ad16afbc4c70e1b6b97daac1b" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="vendor/expressiveos" name="vendor_expressiveos" remote="expressiveos" revision="a91b99bb387cd2c38d9fd6b40df4f9c07140d82e" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/extras" name="vendor_extras" remote="expressiveos" revision="76c27faebfee19943b2c6799e08a0741f5b17b22" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="vendor/gms" name="vendor_gms" remote="expressiveos" revision="7d126a42b41db2d644dc09ce2eff42abc054a032" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" clone-depth="1" />
   <project path="vendor/gms-mosey" name="vendor_gms-mosey" remote="expressiveos" revision="931dc880a8f4c76b6a55a37cf53b7fd449094e24" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
