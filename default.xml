@@ -1105,6 +1105,7 @@
   <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="expressiveos" revision="7fccc9a69e3e7699e93ef09abdde61995ef9013c" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="expressiveos" revision="f5de066214f791269d6fbd07de5b5801284142a4" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" remote="expressiveos" revision="094c6d9305b11184408bc71dd8f094cf7d532335" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="packages/apps/Seedvault" name="packages_apps_Seedvault" remote="expressiveos" revision="c4385b4da70a0708b5319fa02fa51b50d44c0308" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="expressiveos" revision="edb0b1d12e8f4981ae803ff457b8dddf6d51714f" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/ThemeStore" name="packages_apps_ThemeStore" remote="expressiveos" revision="45321d7846949d8f7326bc2c18af2ac9de189c65" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/Updater" name="packages_apps_Updater" remote="expressiveos" revision="cb4c9958e4552f0a54c1c3ae63bf9377014c3fc8" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
