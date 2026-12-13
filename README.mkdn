@@ -49,3 +49,10 @@ ExpressiveOS 2.0 defaults to Official GApps (`WITH_GMS=true`, `ro.expressiveos.v
 Official ExpressiveOS 2.0 builds and monthly ASB updates are managed with `expressiveos-cheetah` (`eos-2.0` in [Denson9874-Device-Central](https://github.com/denson9874/Denson9874-Device-Central)):
 - `setup.sh` / `prepare.sh` / `tools/eos-images.sh` configure and build `eos_<device>-cp4a-user` (`cheetah`, `husky`, `kodiak`, `grizzly`, `cubs`, `yogi`).
 - `sources/update-aosp.py` (`check`, `plan`, `create-repos`, `push`, `verify`, `lint`) applies monthly `android-security-17.0.0_r*` security bulletins cleanly without touching branch `expressiveos` (1.x).
+
+## Manifest Validation & PR Checks
+Every pull request targeting `expressiveos-2.0` runs `.github/workflows/manifest-lint.yml` (`xmllint` + `scripts/lint_manifest.py`, including remote commit-reachability verification for any changed `ExpressiveOS*` project SHAs). You can run the exact same checks locally without a build-kit checkout:
+```bash
+xmllint --noout default.xml
+python3 -B scripts/lint_manifest.py default.xml
+```
