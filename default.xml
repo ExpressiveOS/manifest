@@ -1097,7 +1097,7 @@
   <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="expressiveos" revision="0725fe6f163df2c9ed2635d29d76df49dc0d8318" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/Etar" name="packages_apps_Etar" remote="expressiveos" revision="8173ec802ed046d1670ec03962e686e393a85335" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/EvoEgg" name="packages_apps_EvoEgg" remote="expressiveos" revision="b8e2a6fd72e1686d533468441ff036bfd980512d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
-  <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="expressiveos" revision="25def283b19b4a0347ff4c7cc2ff68b60ca6e591" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="expressiveos" revision="647adb47204dcceaf7103e8dba372eea8bc43e17" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/ExactCalculator" name="packages_apps_ExactCalculator" remote="expressiveos" revision="f389b50e25aa159f260c80628d1c2f89b86152d3" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="expressiveos" revision="7124abb6afb6acb580ba71d5f6569127c86d111a" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="expressiveos" revision="389b8758e58d0b259ef7da73367863815e3f5ce4" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
