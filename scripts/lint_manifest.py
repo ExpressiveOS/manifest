@@ -202,8 +202,14 @@ def verify_changed_eos_pins_reachable(
                     timeout=10,
                     env=env,
                 )
+                # --filter=tree:0 fetches the commit object alone. Without it a
+                # depth-1 fetch downloads every file of the commit, which is
+                # about 1 GB for frameworks_base and exceeds the timeout.
                 proc = subprocess.run(
-                    ["git", "--git-dir", tmpdir, "fetch", "--depth=1", "--quiet", repo_url, rev],
+                    [
+                        "git", "--git-dir", tmpdir, "fetch", "--depth=1",
+                        "--filter=tree:0", "--quiet", repo_url, rev,
+                    ],
                     capture_output=True,
                     text=True,
                     timeout=timeout_sec,
