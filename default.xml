@@ -1075,7 +1075,7 @@
   <project path="trusty/vendor/google/aosp" name="trusty/vendor/google/aosp" remote="aosp" revision="9c665900ef073ff232ad891bd440fa8f129018fe" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="trusty,pdk">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project path="device/google/akita" name="device_google_akita" remote="expressiveos-devices" revision="628f9cc467a7baffd8c2dd447699c48356ec935d" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
+  <project path="device/google/akita" name="device_google_akita" remote="expressiveos-devices" revision="5021de961a621e1d956d9b35f9fa415fae797257" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/cubs" name="device_google_cubs" remote="expressiveos-devices" revision="8cb796e6791e55ac46045885140835b3feb9ca49" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/grizzly" name="device_google_grizzly" remote="expressiveos-devices" revision="9b609ab168997bcf14ce5f1f141c4e2c33737ef1" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
   <project path="device/google/gs201" name="device_google_gs201" remote="expressiveos-devices" revision="50d6b5f17602fa12b0878afcc11862d6a2e50aed" upstream="expressiveos-2.0" dest-branch="expressiveos-2.0" />
